@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\PET SUPPLY STORE\bin\Debug\net10.0\PET SUPPLY STORE.exe
+C:\Users\USER\Desktop\PET SUPPLY STORE\bin\Debug\net10.0\PET SUPPLY STORE.deps.json
+C:\Users\USER\Desktop\PET SUPPLY STORE\bin\Debug\net10.0\PET SUPPLY STORE.runtimeconfig.json
+C:\Users\USER\Desktop\PET SUPPLY STORE\bin\Debug\net10.0\PET SUPPLY STORE.dll
+C:\Users\USER\Desktop\PET SUPPLY STORE\bin\Debug\net10.0\PET SUPPLY STORE.pdb
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.AssemblyInfo.cs
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.dll
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\refint\PET SUPPLY STORE.dll
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.pdb
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\PET SUPPLY STORE.genruntimeconfig.cache
+C:\Users\USER\Desktop\PET SUPPLY STORE\obj\Debug\net10.0\ref\PET SUPPLY STORE.dll
